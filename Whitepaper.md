@@ -1,1 +1,1 @@
-Welcome to the Whitepaper wiki!
+Welcome to the SpaceXpanse Whitepaper!
