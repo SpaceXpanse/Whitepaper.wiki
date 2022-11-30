@@ -1,1 +1,1 @@
-Welcome to the SpaceXpanse Whitepaper!
+Welcome to the SpaceXpanse Multiverse Whitepaper!
