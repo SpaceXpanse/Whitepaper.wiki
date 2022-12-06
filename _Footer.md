@@ -1,1 +1,1 @@
-#### Use the right sidebar to navigate through it.
+### Use the right sidebar to navigate through it.
