@@ -1,2 +1,2 @@
-# Welcome to the SpaceXpanse Multiverse Whitepaper!
+# SpaceXpanse Multiverse Whitepaper
 
